@@ -1,0 +1,64 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Our House</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#e6e9e2;color:#25392f;font:15px system-ui}
+main{max-width:860px;margin:0 auto;padding:24px 20px 48px}
+header{background:#fffdf4;border:1px solid #c3c5ba;border-radius:10px;padding:16px 20px}
+small{letter-spacing:.14em;font-size:10px}
+h1{font:28px Georgia;margin:3px 0 12px}
+img{display:block;width:100%;border:4px solid white;border-radius:6px;box-shadow:0 2px 8px #00000022}
+a.go{display:inline-block;margin-top:16px;padding:10px 16px;background:#45664f;color:white;border-radius:6px;text-decoration:none}
+a.go:hover{background:#38533f}
+section{margin-top:24px;background:#fffdf4;border:1px solid #c3c5ba;border-radius:10px;padding:16px 20px}
+h2{font:19px Georgia;margin:0 0 10px}
+p{line-height:1.55;margin:0 0 10px}
+ul{margin:0;padding-left:20px;line-height:1.55}
+li{margin-bottom:6px}
+code{font:13px ui-monospace,monospace;background:#eef0ea;border:1px solid #c3c5ba;border-radius:4px;padding:1px 5px}
+</style>
+<main>
+<header>
+  <small>COLORADO SPRINGS</small>
+  <h1>Our House</h1>
+  <img src="front-photo.jpg" alt="The house from the street: garage, basketball hoop over the driveway, and a 1984 Camaro">
+  <a class="go" href="model.html">Enter the 3D model</a>
+</header>
+
+<section>
+  <h2>How this came to be</h2>
+  <p>Picture a sketch artist sitting down with someone, interviewing them while sketching a house from memory. But the sketch is not just the house — it is the entire house, every room, with all its contents. Memory alone is not enough for that. The artist works from whatever the memories can be checked against, and the photographs become the interview: each room, each piece of furniture, each corner of the yard checked against an actual photo where one exists, and drawn from honest recollection where a photo cannot help. And with the technology as it exists today, the sketch artist can come up with a very good picture — one you can walk through, light, and turn around. This model is that picture: the sketch the process produced, where the memories built the plan, the photos confirmed the details, and the render is what the two of them together look like.</p>
+  <p>One distinction worth making: the reference photos you can open inside the model are real photographs of the house. The picture above is generated, as is the 3D model itself — both come from those real photos and the memories behind them.</p>
+  <p>And those photos were harder to get than anything today. Back in the day there was no camera on a phone. Taking a picture meant friction, cost, and time: carrying around a bulky camera or a Polaroid, being deliberate enough to actually take the shot, sending the film or the pack to the drugstore for developing, waiting a week, sorting the prints, keeping the good ones. Every photograph in this collection survived that whole process — each one exists because someone bothered to take it, pay for it, and keep it. That is why they could become the interview the sketch artist worked from.</p>
+</section>
+
+<section>
+  <h2>Using the model</h2>
+  <p>The model is a single-page WebGL scene, no install needed. Once inside:</p>
+  <ul>
+    <li>Pick a view from the dropdown in the lower bar: front exterior, backyard, each of the three floors, or a stacked combined view.</li>
+    <li>Drag on the scene to orbit, scroll to zoom. The + and − buttons work when the wheel does not; on a phone, pinch to zoom.</li>
+    <li>Walk mode moves the camera through the rooms.</li>
+    <li>On a phone or tablet, walk mode becomes a clean hands-on view: the header and the regular controls fade away and an on-screen joystick appears in the lower-left corner. Push the knob to walk, steer by tilting it, and let go to stop. The walk pad in the upper-right corner keeps just the walk controls, and full-height walls are the default in walk mode. The Hide UI toggle on the bottom bar works the same on mobile as on a desktop.</li>
+    <li>Checkboxes: Labels shows room names, Full-height walls shows walls without the cutaway, Separate floors fans the floors apart in the combined view.</li>
+    <li>The solar time slider sets the sun for a day, and the shadows move with it.</li>
+    <li>The Reference photos dropdown shows the original photo each room or object was built from. Photos that contained people show a dark "Photo withheld for privacy" tile instead, with the label kept.</li>
+    <li>Save still downloads a PNG of the current view.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Limitations</h2>
+  <p>This is a hand-built reconstruction, not an architectural model. Everything came from family photographs and memory, and the floor plan had to be worked out by interpreting those photos — room sizes, wall positions, door and window locations are reconstructions.</p>
+  <p>That means the plan may have problems that show up in the render: a wall in the wrong place, furniture that does not quite line up with a window, a proportion that looks off. Where the photos disagree with each other, a judgment call was made. The render should still be close to how the house actually felt, but treat any single measurement as an estimate.</p>
+  <ul>
+    <li>Furniture and finishes are simplified, approximate shapes built to match photos.</li>
+    <li>Some areas were never photographed and are best guesses.</li>
+    <li>Family photos with people are not published; their labels remain in the dropdown as placeholders.</li>
+    <li>Best in a current desktop browser. It is noticeably slower on mobile than on desktop, so expect a lower frame rate on a phone or tablet.</li>
+    <li>Lighting is a stylized sun, not a lighting simulation.</li>
+  </ul>
+</section>
+</main>
