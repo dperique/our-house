@@ -1,5 +1,9 @@
 # Our House — interactive 3D model
 
+![The house model rendered as an exploded isometric view of its floors](assets/readme-hero.png)
+
+Live on GitHub Pages: https://dperique.github.io/our-house/
+
 index.html is the front page (cover photo, how to use the model, and its
 limitations); model.html is the single-page WebGL reconstruction of the house as it
 stood in Colorado Springs, rebuilt from family photographs and memories,
